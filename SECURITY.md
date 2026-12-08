@@ -38,4 +38,4 @@ at our discretion, depending on severity and impact.
 - Our websites (seedkeeper.io, satochip.io)
 
 Out of scope: social engineering, physical theft of an unlocked device,
-denial of service attacks, and issues in third-party services.12:53
+denial of service attacks, and issues in third-party services.
